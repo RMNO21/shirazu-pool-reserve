@@ -13,9 +13,13 @@ Developed by **Raman Tondro** ([@RMNO21](https://github.com/RMNO21)).
   <img src="assets/popup_ui.png" alt="SUPS Shirazu Extension Popup" width="340" />
 </p>
 
-<p align="center">
-  <img src="assets/workflow.svg" alt="SUPS Shirazu Architecture" width="92%" />
-</p>
+```mermaid
+flowchart TB
+    A[SUPS Shirazu Extension] --> B[Meal Token Picker<br/>SfxChipWeek.aspx]
+    A --> C[Pool Sniper<br/>SfeReserve.aspx]
+    B --> B1[Sat-Fri Compact Grid<br/>Credit Deficit & Auto-Submit]
+    C --> C1[Table-Click Picker<br/>Polling Loop & Audio Chime]
+```
 
 ---
 
