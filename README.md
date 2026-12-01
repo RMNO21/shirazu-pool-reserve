@@ -6,6 +6,19 @@ Developed by **Raman Tondro** ([@RMNO21](https://github.com/RMNO21)).
 
 ---
 
+
+## Preview & Architecture
+
+<p align="center">
+  <img src="assets/popup_ui.png" alt="SUPS Shirazu Extension Popup" width="340" />
+</p>
+
+<p align="center">
+  <img src="assets/workflow.svg" alt="SUPS Shirazu Architecture" width="92%" />
+</p>
+
+---
+
 ## Features
 
 - **Weekly Food Token Fast Reservation (`SfxChipWeek.aspx`)**:
